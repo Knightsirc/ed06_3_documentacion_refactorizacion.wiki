@@ -87,6 +87,30 @@ Da un error porque nunca llegamos a ese return, por lo tanto sobra, por lo que p
 
 ---
 
+---
+## Clase Cliente
+No se ha detectado nada que refactorizar
+---
+
+---
+## Clase Main
++ Se ha detectado que el menú es confuso y con un orden inadecuado:
+<img width="633" height="240" alt="image" src="https://github.com/user-attachments/assets/b46c0bae-42ff-474a-829d-21018e204c9d" />
+
+                                                               ⬇️
+
+<img width="616" height="234" alt="image" src="https://github.com/user-attachments/assets/23933806-4366-4982-9f53-b4b138a1fa6a" />
+
+<img width="560" height="254" alt="image" src="https://github.com/user-attachments/assets/13396726-662f-4da9-9091-20df12663d30" />
+
++ Se ha creado un método para precargar datos fuera del método principal:
+<img width="837" height="308" alt="image" src="https://github.com/user-attachments/assets/1da31600-5185-4f96-9284-d7f7178d7921" />
+
+                                                               ⬇️
+<img width="969" height="369" alt="image" src="https://github.com/user-attachments/assets/08dfefbd-9d28-4feb-94a3-1105799a4a15" />
+
+---
+
 
 
 
