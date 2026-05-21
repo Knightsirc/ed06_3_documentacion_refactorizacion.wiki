@@ -47,6 +47,9 @@ Da un error porque nunca llegamos a ese return, por lo tanto sobra, por lo que p
 <img width="978" height="173" alt="image" src="https://github.com/user-attachments/assets/d959a5e7-bbb0-463f-ab6f-7d4b51adab82" />
 
 ---
+## Clase Habitación
+---
+
 
 
 
