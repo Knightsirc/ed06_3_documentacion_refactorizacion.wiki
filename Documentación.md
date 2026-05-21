@@ -11,6 +11,7 @@ Da un error porque nunca llegamos a ese return, por lo tanto sobra, por lo que p
 
 + En el mismo método se ha detectado un uso excesivo de ifs, por lo que procederemos a eliminar el early return:
 <img width="1198" height="579" alt="image" src="https://github.com/user-attachments/assets/57d4a60c-a2fb-473c-b214-b7828fa8b013" />
+
 ⬇️ 
 <img width="1215" height="1087" alt="image" src="https://github.com/user-attachments/assets/21f0a555-7cdb-41c1-a157-57dd22debcec" />
 
@@ -19,6 +20,7 @@ Da un error porque nunca llegamos a ese return, por lo tanto sobra, por lo que p
 
 + Se ha detectado un fragmento de código el cual lo separaremos puesto que este código es excesivo:
 <img width="696" height="95" alt="image" src="https://github.com/user-attachments/assets/e4856de2-70a9-430b-99e7-c95a79e3114d" />
+
 ⬇️ 
 <img width="731" height="151" alt="image" src="https://github.com/user-attachments/assets/e197d3f7-6a12-46e4-9629-d8c9e1db84a4" />
 <img width="300" height="36" alt="image" src="https://github.com/user-attachments/assets/20be4e9e-49ab-4769-aa3b-b2c8a854c9be" />
@@ -30,16 +32,19 @@ Da un error porque nunca llegamos a ese return, por lo tanto sobra, por lo que p
 
 + Se procede a extraer y crear un nuevo metodo para suprimir el exceso de for:
 <img width="892" height="187" alt="image" src="https://github.com/user-attachments/assets/d6af3e04-83e3-47f5-be94-f02d7120d044" />
+
 ⬇️
 <img width="908" height="274" alt="image" src="https://github.com/user-attachments/assets/938fc07b-e84f-4d19-83ad-32b0c20b8fb1" />
 
 + Se ha detectado que se puede crear otro método fuera visualizando como queda el for:
 <img width="725" height="330" alt="image" src="https://github.com/user-attachments/assets/3a55ff54-7a1a-425c-b91f-e1133df038b7" />
+
 ⬇️
 <img width="988" height="426" alt="image" src="https://github.com/user-attachments/assets/6b3defb5-810f-4f16-8d92-a4ed2be32b99" />
 
 + Se ha detectado un exceso de comentarios por lo que se procederá a su eliminación:
 <img width="911" height="136" alt="image" src="https://github.com/user-attachments/assets/acd3d78c-c374-47ca-8645-a8aa4fb7f890" />
+
 ⬇️
 <img width="321" height="33" alt="image" src="https://github.com/user-attachments/assets/10454275-4806-40d0-be06-da02bf2b1aa2" />
 
@@ -58,11 +63,13 @@ Da un error porque nunca llegamos a ese return, por lo tanto sobra, por lo que p
 ## Clase Reserva 🧾 
 + Se ha detectado el uso de magical numbers por loq ue se procederá a convertitrlos en constantes:
 <img width="755" height="240" alt="image" src="https://github.com/user-attachments/assets/e8889af7-9690-4bdc-a837-b017da7eaed6" />
+
 ⬇️ 
 <img width="719" height="214" alt="image" src="https://github.com/user-attachments/assets/b0f9996e-271a-4d8d-9806-e1e29a65391b" />
 
 + Se ha detectado el uso de nombres incorrectos en las variables por lo que se reemplazarán por nombres adecuados:
 <img width="744" height="173" alt="image" src="https://github.com/user-attachments/assets/937252ff-9bbb-4819-8e70-9cc9dc24eae2" />
+
 ⬇️ 
 <img width="829" height="481" alt="image" src="https://github.com/user-attachments/assets/bdeaa174-d45f-4745-94af-6de1ba3bedaa" />
 
