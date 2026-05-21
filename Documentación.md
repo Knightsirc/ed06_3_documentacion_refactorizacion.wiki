@@ -89,6 +89,7 @@ Da un error porque nunca llegamos a ese return, por lo tanto sobra, por lo que p
 
 ---
 ## Clase Cliente 🚹 
+
 No se ha detectado nada que refactorizar
 ---
 
