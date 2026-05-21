@@ -109,6 +109,20 @@ No se ha detectado nada que refactorizar
                                                                ⬇️
 <img width="969" height="369" alt="image" src="https://github.com/user-attachments/assets/08dfefbd-9d28-4feb-94a3-1105799a4a15" />
 
+
++ El case Registrar_Cliente lo convertiremos en un método:
+<img width="598" height="857" alt="image" src="https://github.com/user-attachments/assets/8a465b94-aaf8-47d8-a394-f6407b05dc23" />
+ 
+                                                               ⬇️
+
+<img width="611" height="864" alt="image" src="https://github.com/user-attachments/assets/6af3ebda-5ac5-4bb5-a884-140862187209" />
+
++ Este método sigue siendo grande por lo que lo simplificaremos de la siguiente manera, cada while lo convertiremos en un método:
+
+                                                               ⬇️
+
+<img width="526" height="223" alt="image" src="https://github.com/user-attachments/assets/e3a4843a-c5fc-43f6-b591-e7a9e2b3ad7e" />
+
 ---
 
 
