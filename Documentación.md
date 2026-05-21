@@ -28,4 +28,10 @@ Da un error porque nunca llegamos a ese return, por lo tanto sobra, por lo que p
 ⬇️
 <img width="1028" height="122" alt="image" src="https://github.com/user-attachments/assets/5a1f9852-47b4-4a60-8449-9b93ab4ac44a" />
 
++ Se procede a extraer y crear un nuevo metodo para suprimir el exceso de for:
+<img width="892" height="187" alt="image" src="https://github.com/user-attachments/assets/d6af3e04-83e3-47f5-be94-f02d7120d044" />
+⬇️
+<img width="908" height="274" alt="image" src="https://github.com/user-attachments/assets/938fc07b-e84f-4d19-83ad-32b0c20b8fb1" />
+
+
 
