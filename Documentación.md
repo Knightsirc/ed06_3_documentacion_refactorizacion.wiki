@@ -13,8 +13,8 @@ Da un error porque nunca llegamos a ese return, por lo tanto sobra, por lo que p
 <img width="1198" height="579" alt="image" src="https://github.com/user-attachments/assets/57d4a60c-a2fb-473c-b214-b7828fa8b013" />
 ⬇️ 
 <img width="1215" height="1087" alt="image" src="https://github.com/user-attachments/assets/21f0a555-7cdb-41c1-a157-57dd22debcec" />
-Como podemos apreciar el código ha cambiado al hacer esto
-
+Note
+> Como podemos apreciar el código ha cambiado al hacer esto
 
 + Se ha detectado un fragmento de código el cual lo separaremos puesto que este código es excesivo:
 <img width="696" height="95" alt="image" src="https://github.com/user-attachments/assets/e4856de2-70a9-430b-99e7-c95a79e3114d" />
