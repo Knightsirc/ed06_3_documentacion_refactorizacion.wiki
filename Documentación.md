@@ -47,7 +47,12 @@ Da un error porque nunca llegamos a ese return, por lo tanto sobra, por lo que p
 <img width="978" height="173" alt="image" src="https://github.com/user-attachments/assets/d959a5e7-bbb0-463f-ab6f-7d4b51adab82" />
 
 ---
-## Clase Habitación
+## Clase Habitación 🏠 
+
++ Se ha detectado un método que no se llama ni se necesita en el resto de las clases, por lo que se procederá a su eliminación:
+<img width="633" height="236" alt="image" src="https://github.com/user-attachments/assets/d40e8973-b121-4355-9850-1f6f14832a35" />
+
+
 ---
 
 
