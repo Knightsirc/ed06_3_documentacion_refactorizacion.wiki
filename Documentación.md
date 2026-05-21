@@ -33,5 +33,22 @@ Da un error porque nunca llegamos a ese return, por lo tanto sobra, por lo que p
 ⬇️
 <img width="908" height="274" alt="image" src="https://github.com/user-attachments/assets/938fc07b-e84f-4d19-83ad-32b0c20b8fb1" />
 
++ Se ha detectado que se puede crear otro método fuera visualizando como queda el for:
+<img width="725" height="330" alt="image" src="https://github.com/user-attachments/assets/3a55ff54-7a1a-425c-b91f-e1133df038b7" />
+⬇️
+<img width="988" height="426" alt="image" src="https://github.com/user-attachments/assets/6b3defb5-810f-4f16-8d92-a4ed2be32b99" />
+
++ Se ha detectado un exceso de comentarios por lo que se procederá a su eliminación:
+<img width="911" height="136" alt="image" src="https://github.com/user-attachments/assets/acd3d78c-c374-47ca-8645-a8aa4fb7f890" />
+⬇️
+<img width="321" height="33" alt="image" src="https://github.com/user-attachments/assets/10454275-4806-40d0-be06-da02bf2b1aa2" />
+
++ Método duplicado y complejo, por lo que se procederá a su eliminación:
+<img width="978" height="173" alt="image" src="https://github.com/user-attachments/assets/d959a5e7-bbb0-463f-ab6f-7d4b51adab82" />
+---
+
+
+
+
 
 
