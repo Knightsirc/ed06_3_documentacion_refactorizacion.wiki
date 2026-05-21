@@ -88,12 +88,12 @@ Da un error porque nunca llegamos a ese return, por lo tanto sobra, por lo que p
 ---
 
 ---
-## Clase Cliente
+## Clase Cliente 🚹 
 No se ha detectado nada que refactorizar
 ---
 
 ---
-## Clase Main
+## Clase Main ✅ 
 + Se ha detectado que el menú es confuso y con un orden inadecuado:
 <img width="633" height="240" alt="image" src="https://github.com/user-attachments/assets/b46c0bae-42ff-474a-829d-21018e204c9d" />
 
