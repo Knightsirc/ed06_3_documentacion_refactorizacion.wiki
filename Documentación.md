@@ -123,6 +123,20 @@ No se ha detectado nada que refactorizar
 
 <img width="526" height="223" alt="image" src="https://github.com/user-attachments/assets/e3a4843a-c5fc-43f6-b591-e7a9e2b3ad7e" />
 
+
++ Al igual que con el case anterior se creará un método para el case Registrar_Habitacion:
+
+<img width="778" height="255" alt="image" src="https://github.com/user-attachments/assets/e9d9d471-0761-4248-bc64-d9e0181c0720" />
+
+
++ Crearemos otro para Reservar_habitacion:
+
+<img width="727" height="804" alt="image" src="https://github.com/user-attachments/assets/ae1210cc-d218-47d5-be01-2eaf29a45e05" />
+
+Dando como resultado un  main más limpio:
+
+<img width="997" height="968" alt="image" src="https://github.com/user-attachments/assets/538c0d94-ee64-4fef-93ae-9f78c4c93315" />
+
 ---
 
 
