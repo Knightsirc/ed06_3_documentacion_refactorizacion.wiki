@@ -54,7 +54,14 @@ Da un error porque nunca llegamos a ese return, por lo tanto sobra, por lo que p
 
 
 ---
+---
+## Clase Reserva 🧾 
++ Se ha detectado el uso de magical numbers por loq ue se procederá a convertitrlos en constantes:
+<img width="755" height="240" alt="image" src="https://github.com/user-attachments/assets/e8889af7-9690-4bdc-a837-b017da7eaed6" />
+<img width="755" height="240" alt="image" src="https://github.com/user-attachments/assets/e8889af7-9690-4bdc-a837-b017da7eaed6" />
 
+⬇️ 
+---
 
 
 
