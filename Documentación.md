@@ -58,9 +58,17 @@ Da un error porque nunca llegamos a ese return, por lo tanto sobra, por lo que p
 ## Clase Reserva 🧾 
 + Se ha detectado el uso de magical numbers por loq ue se procederá a convertitrlos en constantes:
 <img width="755" height="240" alt="image" src="https://github.com/user-attachments/assets/e8889af7-9690-4bdc-a837-b017da7eaed6" />
-<img width="755" height="240" alt="image" src="https://github.com/user-attachments/assets/e8889af7-9690-4bdc-a837-b017da7eaed6" />
-
 ⬇️ 
+<img width="719" height="214" alt="image" src="https://github.com/user-attachments/assets/b0f9996e-271a-4d8d-9806-e1e29a65391b" />
+
++ Se ha detectado el uso de nombres incorrectos en las variables por lo que se reemplazarán por nombres adecuados:
+<img width="744" height="173" alt="image" src="https://github.com/user-attachments/assets/937252ff-9bbb-4819-8e70-9cc9dc24eae2" />
+⬇️ 
+<img width="829" height="481" alt="image" src="https://github.com/user-attachments/assets/bdeaa174-d45f-4745-94af-6de1ba3bedaa" />
+
++ Se ha detectado que el método mostrarReserva no es llamado en ningún momento por lo que procederemos a su eliminación:
+<img width="1237" height="187" alt="image" src="https://github.com/user-attachments/assets/625b4f48-afe4-4f4c-a0c6-95242bfbb665" />
+
 ---
 
 
